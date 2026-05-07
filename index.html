@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Odyssey — Full Character & God Tree</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <svg id="svg" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+        <path d="M2 2L8 5L2 8" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </marker>
+      <filter id="glow-gold">
+        <feGaussianBlur stdDeviation="3" result="blur"/>
+        <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <filter id="glow-soft">
+        <feGaussianBlur stdDeviation="2" result="blur"/>
+        <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+    <g id="edges-g"></g>
+    <g id="nodes-g"></g>
+  </svg>
+  <div id="title-block">
+    <h1>The Odyssey</h1>
+    <p>Characters &amp; Gods — Interlinked</p>
+  </div>
+  <div id="search-wrap">
+    <label for="search-input">Seek a Character</label>
+    <input id="search-input" type="text" placeholder="Type a name (e.g., Odysseus, Athena)">
+    <div id="search-results"></div>
+  </div>
+  <div id="timeline-controls" aria-label="Timeline filters"></div>
+  <div id="tip">
+    <div class="tip-name" id="tn"></div>
+    <div class="tip-cat" id="tc"></div>
+    <div class="tip-desc" id="td"></div>
+  </div>
+  <div id="edgelabel"></div>
+  <div id="legend"></div>
+  <div id="controls"></div>
+  <div id="story-controls" aria-label="Story path modes"></div>
+  <div id="story-caption" aria-live="polite"></div>
+  <div id="hint">Scroll to zoom · Drag to pan<br>Hover nodes &amp; edges for details</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
